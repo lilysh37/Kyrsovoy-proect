@@ -120,6 +120,9 @@
     <EmbeddedResource Include="LiquidConcentrationRecalculationForm.resx">
       <DependentUpon>LiquidConcentrationRecalculationForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="LiquidDropsToMlForm.resx">
+      <DependentUpon>LiquidDropsToMlForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="LiquidWeightBasedForm.resx">
       <DependentUpon>LiquidWeightBasedForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -146,6 +149,9 @@
     </Compile>
     <EmbeddedResource Include="TabletsCourseForm.resx">
       <DependentUpon>TabletsCourseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TabletsDosageRecalculationForm.resx">
+      <DependentUpon>TabletsDosageRecalculationForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="TabletsWeightBasedForm.resx">
       <DependentUpon>TabletsWeightBasedForm.cs</DependentUpon>

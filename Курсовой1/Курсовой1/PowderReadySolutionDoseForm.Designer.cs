@@ -46,10 +46,13 @@
             // btnSave
             // 
             this.btnSave.FlatAppearance.BorderSize = 0;
+            this.btnSave.Size = new System.Drawing.Size(220, 40);
             // 
             // btnClear
             // 
             this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.Location = new System.Drawing.Point(246, 580);
+            this.btnClear.Size = new System.Drawing.Size(170, 40);
             // 
             // lblTitle
             // 

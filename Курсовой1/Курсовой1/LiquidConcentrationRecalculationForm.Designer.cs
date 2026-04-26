@@ -45,6 +45,12 @@
             this.pnlInputs.SuspendLayout();
             this.SuspendLayout();
             // 
+            // btnClear
+            // 
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.Location = new System.Drawing.Point(246, 621);
+            this.btnClear.Size = new System.Drawing.Size(194, 40);
+            // 
             // btnBack
             // 
             this.btnBack.FlatAppearance.BorderSize = 0;
@@ -53,16 +59,11 @@
             // 
             this.btnSave.FlatAppearance.BorderSize = 0;
             this.btnSave.Location = new System.Drawing.Point(20, 621);
-            // 
-            // btnClear
-            // 
-            this.btnClear.FlatAppearance.BorderSize = 0;
-            this.btnClear.Location = new System.Drawing.Point(220, 621);
+            this.btnSave.Size = new System.Drawing.Size(220, 40);
             // 
             // txtResult
             // 
             this.txtResult.Location = new System.Drawing.Point(20, 481);
-            this.txtResult.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // lblResult
             // 

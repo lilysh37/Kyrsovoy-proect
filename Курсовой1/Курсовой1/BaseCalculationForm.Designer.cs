@@ -49,7 +49,7 @@
             this.btnSave.ForeColor = System.Drawing.Color.White;
             this.btnSave.Location = new System.Drawing.Point(20, 580);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(180, 40);
+            this.btnSave.Size = new System.Drawing.Size(220, 40);
             this.btnSave.TabIndex = 3;
             this.btnSave.Text = "💾 Сохранить результат";
             this.btnSave.UseVisualStyleBackColor = false;
@@ -63,9 +63,9 @@
             this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClear.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.btnClear.ForeColor = System.Drawing.Color.White;
-            this.btnClear.Location = new System.Drawing.Point(220, 580);
+            this.btnClear.Location = new System.Drawing.Point(452, 580);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(150, 40);
+            this.btnClear.Size = new System.Drawing.Size(208, 40);
             this.btnClear.TabIndex = 4;
             this.btnClear.Text = "🔄 Очистить поля";
             this.btnClear.UseVisualStyleBackColor = false;

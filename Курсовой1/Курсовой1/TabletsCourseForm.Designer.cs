@@ -53,11 +53,13 @@
             // 
             this.btnSave.FlatAppearance.BorderSize = 0;
             this.btnSave.Location = new System.Drawing.Point(15, 617);
+            this.btnSave.Size = new System.Drawing.Size(225, 40);
             // 
             // btnClear
             // 
             this.btnClear.FlatAppearance.BorderSize = 0;
-            this.btnClear.Location = new System.Drawing.Point(215, 617);
+            this.btnClear.Location = new System.Drawing.Point(246, 617);
+            this.btnClear.Size = new System.Drawing.Size(165, 40);
             // 
             // txtResult
             // 

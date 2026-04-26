@@ -32,84 +32,129 @@
             this.btnCalculate = new System.Windows.Forms.Button();
             this.pnlInputs.SuspendLayout();
             this.SuspendLayout();
-
-            // Form settings
-            this.ClientSize = new System.Drawing.Size(800, 650);
-            this.Text = "Жидкость - Капли в мл";
-            this.BackColor = System.Drawing.Color.FromArgb(240, 240, 240);
-            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.BaseForm_FormClosing);
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-
+            // 
+            // btnBack
+            // 
+            this.btnBack.FlatAppearance.BorderSize = 0;
+            // 
+            // btnSave
+            // 
+            this.btnSave.FlatAppearance.BorderSize = 0;
+            this.btnSave.Size = new System.Drawing.Size(220, 40);
+            // 
+            // btnClear
+            // 
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.Location = new System.Drawing.Point(246, 580);
+            this.btnClear.Size = new System.Drawing.Size(172, 40);
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click_1);
+            // 
             // lblTitle
-            this.lblTitle.Text = "💧 ПЕРЕВОД КАПЕЛЬ В МИЛЛИЛИТРЫ";
+            // 
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(152)))), ((int)(((byte)(0)))));
             this.lblTitle.Location = new System.Drawing.Point(30, 70);
+            this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(740, 40);
-            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(255, 152, 0);
+            this.lblTitle.TabIndex = 5;
+            this.lblTitle.Text = "💧 ПЕРЕВОД КАПЕЛЬ В МИЛЛИЛИТРЫ";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
+            // 
             // lblDescription
-            this.lblDescription.Text = "Узнайте, сколько миллилитров содержится в указанном количестве капель\n" +
-                                      "для разных типов жидкостей.";
+            // 
+            this.lblDescription.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblDescription.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
             this.lblDescription.Location = new System.Drawing.Point(30, 120);
+            this.lblDescription.Name = "lblDescription";
             this.lblDescription.Size = new System.Drawing.Size(740, 50);
-            this.lblDescription.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblDescription.ForeColor = System.Drawing.Color.FromArgb(80, 80, 80);
+            this.lblDescription.TabIndex = 6;
+            this.lblDescription.Text = "Узнайте, сколько миллилитров содержится в указанном количестве капель\nдля разных " +
+    "типов жидкостей.";
             this.lblDescription.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
+            // 
             // pnlInputs
-            this.pnlInputs.Location = new System.Drawing.Point(150, 180);
-            this.pnlInputs.Size = new System.Drawing.Size(500, 100);
+            // 
             this.pnlInputs.BackColor = System.Drawing.Color.White;
             this.pnlInputs.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-
-            // lblDrops
-            this.lblDrops.Text = "Количество капель:";
-            this.lblDrops.Location = new System.Drawing.Point(100, 35);
-            this.lblDrops.Size = new System.Drawing.Size(150, 25);
-            this.lblDrops.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-
-            // txtDrops
-            this.txtDrops.Location = new System.Drawing.Point(260, 32);
-            this.txtDrops.Size = new System.Drawing.Size(100, 27);
-            this.txtDrops.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtDrops.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-
-            // lblDropsUnit
-            this.lblDropsUnit.Text = "кап";
-            this.lblDropsUnit.Location = new System.Drawing.Point(370, 35);
-            this.lblDropsUnit.Size = new System.Drawing.Size(40, 25);
-            this.lblDropsUnit.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblDropsUnit.ForeColor = System.Drawing.Color.FromArgb(255, 152, 0);
-
-            // Добавление элементов на панель
             this.pnlInputs.Controls.Add(this.lblDrops);
             this.pnlInputs.Controls.Add(this.txtDrops);
             this.pnlInputs.Controls.Add(this.lblDropsUnit);
-
+            this.pnlInputs.Location = new System.Drawing.Point(150, 180);
+            this.pnlInputs.Name = "pnlInputs";
+            this.pnlInputs.Size = new System.Drawing.Size(500, 100);
+            this.pnlInputs.TabIndex = 7;
+            // 
+            // lblDrops
+            // 
+            this.lblDrops.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.lblDrops.Location = new System.Drawing.Point(100, 35);
+            this.lblDrops.Name = "lblDrops";
+            this.lblDrops.Size = new System.Drawing.Size(150, 25);
+            this.lblDrops.TabIndex = 0;
+            this.lblDrops.Text = "Количество капель:";
+            // 
+            // txtDrops
+            // 
+            this.txtDrops.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDrops.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.txtDrops.Location = new System.Drawing.Point(260, 32);
+            this.txtDrops.Name = "txtDrops";
+            this.txtDrops.Size = new System.Drawing.Size(100, 30);
+            this.txtDrops.TabIndex = 1;
+            // 
+            // lblDropsUnit
+            // 
+            this.lblDropsUnit.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblDropsUnit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(152)))), ((int)(((byte)(0)))));
+            this.lblDropsUnit.Location = new System.Drawing.Point(370, 35);
+            this.lblDropsUnit.Name = "lblDropsUnit";
+            this.lblDropsUnit.Size = new System.Drawing.Size(40, 25);
+            this.lblDropsUnit.TabIndex = 2;
+            this.lblDropsUnit.Text = "кап";
+            // 
             // btnCalculate
-            this.btnCalculate.Text = "Перевести в миллилитры";
-            this.btnCalculate.Location = new System.Drawing.Point(150, 300);
-            this.btnCalculate.Size = new System.Drawing.Size(500, 50);
-            this.btnCalculate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnCalculate.BackColor = System.Drawing.Color.FromArgb(255, 152, 0);
-            this.btnCalculate.ForeColor = System.Drawing.Color.White;
-            this.btnCalculate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCalculate.FlatAppearance.BorderSize = 0;
+            // 
+            this.btnCalculate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(152)))), ((int)(((byte)(0)))));
             this.btnCalculate.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCalculate.FlatAppearance.BorderSize = 0;
+            this.btnCalculate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCalculate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnCalculate.ForeColor = System.Drawing.Color.White;
+            this.btnCalculate.Location = new System.Drawing.Point(150, 300);
+            this.btnCalculate.Name = "btnCalculate";
+            this.btnCalculate.Size = new System.Drawing.Size(500, 50);
+            this.btnCalculate.TabIndex = 8;
+            this.btnCalculate.Text = "Перевести в миллилитры";
+            this.btnCalculate.UseVisualStyleBackColor = false;
             this.btnCalculate.Click += new System.EventHandler(this.btnCalculate_Click);
-
-            // Добавление элементов на форму
+            // 
+            // LiquidDropsToMlForm
+            // 
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.ClientSize = new System.Drawing.Size(800, 650);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.lblDescription);
             this.Controls.Add(this.pnlInputs);
             this.Controls.Add(this.btnCalculate);
-
+            this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.Name = "LiquidDropsToMlForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Жидкость - Капли в мл";
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.BaseForm_FormClosing);
+            this.Controls.SetChildIndex(this.btnCalculate, 0);
+            this.Controls.SetChildIndex(this.pnlInputs, 0);
+            this.Controls.SetChildIndex(this.lblDescription, 0);
+            this.Controls.SetChildIndex(this.lblTitle, 0);
+            this.Controls.SetChildIndex(this.btnClear, 0);
+            this.Controls.SetChildIndex(this.btnSave, 0);
+            this.Controls.SetChildIndex(this.txtResult, 0);
+            this.Controls.SetChildIndex(this.lblResult, 0);
+            this.Controls.SetChildIndex(this.btnBack, 0);
             this.pnlInputs.ResumeLayout(false);
             this.pnlInputs.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
     }
 }
