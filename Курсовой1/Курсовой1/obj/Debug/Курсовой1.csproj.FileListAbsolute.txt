@@ -16,3 +16,25 @@ C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курс�
 C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.PowderSolutionPreparationForm.resources
 C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.TabletsWeightBasedForm.resources
 C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.PowderReadySolutionDoseForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.LiquidDropsToMlForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.TabletsDosageRecalculationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\bin\Debug\Курсовой1.exe.config
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\bin\Debug\Курсовой1.exe
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\bin\Debug\Курсовой1.pdb
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.csproj.AssemblyReference.cache
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.BaseCalculationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.LiquidConcentrationRecalculationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.LiquidDropsToMlForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.LiquidWeightBasedForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.MainMenuForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.PowderDilutionRecalculationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.PowderReadySolutionDoseForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.PowderSolutionPreparationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.Properties.Resources.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.TabletsCourseForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.TabletsDosageRecalculationForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\DrugDosageCalculator.TabletsWeightBasedForm.resources
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.csproj.GenerateResource.cache
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.csproj.CoreCompileInputs.cache
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.exe
+C:\Users\37lyl\Desktop\практика\Курсач 1\Курсовой1\Курсовой1\obj\Debug\Курсовой1.pdb

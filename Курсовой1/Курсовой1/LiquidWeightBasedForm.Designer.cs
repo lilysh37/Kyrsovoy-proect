@@ -29,6 +29,7 @@
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LiquidWeightBasedForm));
             this.lblTitle = new System.Windows.Forms.Label();
             this.lblDescription = new System.Windows.Forms.Label();
             this.pnlInputs = new System.Windows.Forms.Panel();
@@ -53,7 +54,6 @@
             // 
             this.btnSave.FlatAppearance.BorderSize = 0;
             this.btnSave.Location = new System.Drawing.Point(20, 621);
-            this.btnSave.Size = new System.Drawing.Size(220, 40);
             // 
             // btnClear
             // 
@@ -219,10 +219,12 @@
             this.Controls.Add(this.pnlInputs);
             this.Controls.Add(this.btnCalculate);
             this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "LiquidWeightBasedForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Жидкость - Расчет по весу пациента";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.BaseForm_FormClosing);
+            this.Load += new System.EventHandler(this.LiquidWeightBasedForm_Load);
             this.Controls.SetChildIndex(this.btnCalculate, 0);
             this.Controls.SetChildIndex(this.pnlInputs, 0);
             this.Controls.SetChildIndex(this.lblDescription, 0);

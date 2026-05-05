@@ -74,5 +74,10 @@ namespace DrugDosageCalculator
         {
             Application.Exit();
         }
+
+        private void LiquidWeightBasedForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
